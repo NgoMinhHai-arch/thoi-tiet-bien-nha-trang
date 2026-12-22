@@ -2,8 +2,10 @@
 
 Chạy: python 2_tinh.py   (vài giây). Muốn tự viết SQL thì mở tệp bien.db bằng DB Browser for SQLite.
 """
-import csv, sqlite3
+import csv, sqlite3, sys
 from pathlib import Path
+
+sys.stdout.reconfigure(encoding="utf-8")     # để in được tiếng Việt ở mọi cửa sổ lệnh
 
 GOC = Path(__file__).parent
 (GOC / "bien.db").unlink(missing_ok=True)

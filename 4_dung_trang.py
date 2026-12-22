@@ -5,6 +5,8 @@ Chạy: python 4_dung_trang.py "C:/duong-dan/portfolio/public"
 import csv, json, shutil, sys
 from pathlib import Path
 
+sys.stdout.reconfigure(encoding="utf-8")     # để in được tiếng Việt ở mọi cửa sổ lệnh
+
 GOC = Path(__file__).parent
 WEB = Path(sys.argv[1])
 TEN = "di-bien-nha-trang-thang-nao-dep-nhat.html"

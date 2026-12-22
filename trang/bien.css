@@ -4,31 +4,31 @@
 .bien .case-intro{max-width:74ch;margin-top:13px}
 .bien .case-intro strong{font-weight:560}
 .an{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-.bieu-do{background:#0c3540;color:#f7fbf8;margin-top:20px;padding:22px 3% 20px;font-variant-numeric:tabular-nums}
+.bieu-do{background:#181f39;color:#fffdf5;margin-top:20px;padding:22px 3% 20px;font-variant-numeric:tabular-nums}
 .bieu-do h2{font-size:clamp(18px,1.6vw,23px);letter-spacing:-.02em;line-height:1.25}
-.bieu-do .phu{font-size:14px;color:#b9d2d4;margin-top:4px}
-.cot-nhom{display:grid;grid-template-columns:repeat(12,1fr);margin-top:20px;border-bottom:1px solid #5d868d}
-.cot{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:250px;color:#e3efee;font-size:15px;position:relative;padding-top:4px}
+.bieu-do .phu{font-size:14px;color:#c0ceea;margin-top:4px}
+.cot-nhom{display:grid;grid-template-columns:repeat(12,1fr);margin-top:20px;border-bottom:1px solid #515778}
+.cot{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:250px;color:#dee5ff;font-size:15px;position:relative;padding-top:4px}
 .cot b{font-weight:560;margin-bottom:6px}
-.cot i{display:block;width:min(24px,62%);height:calc(var(--p)*1.9px);min-height:2px;border-radius:4px 4px 0 0;background:#6f9ba2}
-.cot.tot i{background:#ffcb43}
-.cot.tot b{color:#ffdc7d}
-.cot:hover{background:#ffffff0d}
+.cot i{display:block;width:min(24px,62%);height:calc(var(--p)*1.9px);min-height:2px;border-radius:4px 4px 0 0;background:#94a6ff}
+.cot.tot i{background:#ffcc51}
+.cot.tot b{color:#ffda70}
+.cot:hover{background:#ffffff11}
 .cot[aria-pressed=true]{background:#ffffff1a}
 .bieu-do button:focus-visible{outline:3px solid #fff;outline-offset:-3px}
-.cot span{position:absolute;bottom:-30px;font-size:14px;color:#cfe0e1}
+.cot span{position:absolute;bottom:-30px;font-size:14px;color:#dee5ff}
 .cot[aria-pressed=true] span{color:#fff;font-weight:640}
-.doc-so{display:grid;grid-template-columns:1.5fr repeat(4,1fr);gap:16px;align-items:end;margin-top:46px;padding-top:15px;border-top:1px solid #3a636b}
-.doc-so>b{font:560 clamp(20px,1.9vw,30px)/1.2 var(--title);color:#ffdc7d}
-.doc-so div{font-size:14px;color:#b9d2d4;line-height:1.4}
+.doc-so{display:grid;grid-template-columns:1.5fr repeat(4,1fr);gap:16px;align-items:end;margin-top:46px;padding-top:15px;border-top:1px solid #464e68}
+.doc-so>b{font:560 clamp(20px,1.9vw,30px)/1.2 var(--title);color:#ffda70}
+.doc-so div{font-size:14px;color:#c0ceea;line-height:1.4}
 .doc-so strong{display:block;font-size:clamp(17px,1.6vw,23px);font-weight:540;color:#fff}
-.bo-chon{display:flex;flex-wrap:wrap;gap:12px 34px;margin-top:20px;padding-top:15px;border-top:1px solid #3a636b}
+.bo-chon{display:flex;flex-wrap:wrap;gap:12px 34px;margin-top:20px;padding-top:15px;border-top:1px solid #464e68}
 .bo-chon p{flex-basis:100%;font-size:15px}
 .bo-chon fieldset{border:0;padding:0;margin:0;min-width:0}
-.bo-chon legend{font-size:14px;color:#b9d2d4;padding:0;margin-bottom:2px}
-.bo-chon button{min-height:44px;padding:4px 12px;font-size:15px;color:#e3efee;border-bottom:2px solid #4b757d}
-.bo-chon button:hover{background:#ffffff14}
-.bo-chon button[aria-pressed=true]{color:#ffdc7d;border-color:#ffcb43;font-weight:600}
+.bo-chon legend{font-size:14px;color:#c0ceea;padding:0;margin-bottom:2px}
+.bo-chon button{min-height:44px;padding:4px 12px;font-size:15px;color:#dee5ff;border-bottom:2px solid #4d566d}
+.bo-chon button:hover{background:#ffffff11}
+.bo-chon button[aria-pressed=true]{color:#ffda70;border-color:#ffda70;font-weight:600}
 .nguon{font-size:13px;line-height:1.5;color:var(--text);margin-top:12px;max-width:none}
 .nguon a{text-decoration:underline;text-underline-offset:.2em}
 .bang-thang :is(td,th):not(:first-child){text-align:right}
@@ -41,7 +41,7 @@
 .chu-thich{display:flex;gap:22px;margin-top:18px;font-size:14px}
 .chu-thich span:before,.so-doi .diem{content:"";display:inline-block;width:12px;height:12px;border-radius:50%;background:#3045ed}
 .chu-thich span:before{margin-right:8px;vertical-align:-1px}
-.chu-thich .k-mh:before,.so-doi .mh{background:#d9480f}
+.chu-thich .k-mh:before,.so-doi .mh{background:#ff592e}
 .so-doi{width:100%;border-collapse:collapse;font-size:15px;font-variant-numeric:tabular-nums;margin:6px 0 10px}
 .so-doi th{font-weight:540;font-size:13px;color:var(--text);text-align:right;padding:4px 0 4px 14px;white-space:nowrap}
 .so-doi td{text-align:right;padding:0 0 0 14px;white-space:nowrap}
